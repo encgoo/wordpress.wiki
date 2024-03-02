@@ -17,4 +17,21 @@ Note that all the files already created or to be created are all stored locally.
 ### Local wp folder
 Find the folder using "Go to site folder", then go to app->public. This is a folder similar to the one if you ftp to a "real" WordPress website. Go into wp-content->themes. All the themes installed by wp can be found there.
 
+### Create a local theme (optional)
+Create an empty folder there using the new theme name. 
+
+### Pick a theme
+First access WP from the Local app. Click "WP Admin" for the new site. WP is opened in a new browser window. 
+Theme is under Appearance:
+![image](https://github.com/encgoo/wordpress/assets/6731270/3713bc94-44a3-4fcf-8c44-0e0b46184c49)
+The installed themes shown in the local wp folder are shown here as well. Pick a theme or "Add New Theme". Or even "customize" an existing theme.
+
+### Home page
+### pick a home page
+Details are in this [link](https://wordpress.com/support/templates/edit-the-default-homepage-template/) to setup the home page. **NOTE** since a theme was picked in the above step, here we can select to use the default home page from the theme as the home page. To do so, go to Settings->Reading. P
+ick the home page there.
+### edit home page
+From dashboard, Appearance->Editor.
+Use the "+" button to add "blocks" to the page.
+
 
