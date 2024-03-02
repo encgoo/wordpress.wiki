@@ -27,11 +27,19 @@ Theme is under Appearance:
 The installed themes shown in the local wp folder are shown here as well. Pick a theme or "Add New Theme". Or even "customize" an existing theme.
 
 ### Home page
-### pick a home page
+The new website needs a home page.
+#### pick a home page
 Details are in this [link](https://wordpress.com/support/templates/edit-the-default-homepage-template/) to setup the home page. **NOTE** since a theme was picked in the above step, here we can select to use the default home page from the theme as the home page. To do so, go to Settings->Reading. P
 ick the home page there.
-### edit home page
+#### edit home page
 From dashboard, Appearance->Editor.
 Use the "+" button to add "blocks" to the page.
+
+## Save
+The Save button can be found at the top right corner.
+
+## View 
+Back to the Local App, click on the "..." next to your website, and select "Open site". The website home page will be opened in a new browser window with the above changes.
+![image](https://github.com/encgoo/wordpress/assets/6731270/1f7c9c45-3277-4785-b719-5142391e2d10)
 
 
