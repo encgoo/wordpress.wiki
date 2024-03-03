@@ -1,5 +1,17 @@
 # WP sidebar
+Note that some themes support sidebar directly, and it is the easier approach to select a theme like that for your side when using sidebar. 
 
+But sidebar can be added to a theme that does not support sidebar originally.
+
+# Use sidebar from a theme
+ColorMag is one of the themes that supports sidebar. 
+
+## create a sidebar
+Appearance->Widgets. Then you can add "Left Sidebar" or "Right SideBar".
+![image](https://github.com/encgoo/wordpress/assets/6731270/90e8bd81-2d0e-4295-9e13-e393a901281b)
+
+
+# Add sidebar to a theme
 Use the site editor to add a sidebar to a page. To do so, need to modify the Theme to support sidebar.
 
 ## page template
