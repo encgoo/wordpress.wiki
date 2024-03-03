@@ -13,7 +13,21 @@ Here we want to add a sidebar to a page, so we need to modify the config/templat
 * Add content to the newly added column (as side bar).
 ** Select the column, and add blocks into it.
 
+To make a sidebar, we can add a [navigation block](https://wordpress.com/support/wordpress-editor/blocks/navigation-block/).
 
+## Navigation block
+To add a block into another block, use the "+" button at the top left corner. Now tricky details here. When you select the Columns block, you can only add a Column block in it _first_. Then you can add a Navigation block into the Column block. It is tricky which block has been selected in the editor, the Columns, Column, or the Navigation block.
+
+### block settings
+_When the Navigation block is selected_, the right panel allows you to change the settings. 
+![image](https://github.com/encgoo/wordpress/assets/6731270/239bbe59-b5c1-4832-89f4-b649377ea0d7)
+One important thing is the orientation. Default to horizontal.
+
+Open up the Advanced settings, and a name can be assigned to this Navigation block. Then this becomes a custom sidebar.
+
+# Add sidebar to other page
+
+# Edit existing sidbar
 
 
 # Reference
