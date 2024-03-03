@@ -10,8 +10,15 @@ ColorMag is one of the themes that supports sidebar.
 Appearance->Widgets. Then you can add "Left Sidebar" or "Right SideBar".
 ![image](https://github.com/encgoo/wordpress/assets/6731270/90e8bd81-2d0e-4295-9e13-e393a901281b)
 
+## show this side bar
+Appearance->Theme. Customize the theme being used. 
+Go to Global->Sidebar. In Default layout for pages only, pick the one that a left sidebar can be shown.
+![image](https://github.com/encgoo/wordpress/assets/6731270/51dad472-2034-4157-836f-1945eee5390b)
+
 
 # Add sidebar to a theme
+If the theme itself doesn't come with sidebar, a sidebar can still be added, but the process is more involved.
+
 Use the site editor to add a sidebar to a page. To do so, need to modify the Theme to support sidebar.
 
 ## page template
