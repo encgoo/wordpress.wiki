@@ -46,4 +46,5 @@ Back to the Local App, click on the "..." next to your website, and select "Open
 We can pull/push from/to WPEngine. 
 
 ## Choose PHP/Database
-To run a pull down in Local, pay attention to things like PHP/Database version. If the site has trouble to start, change the PHP version to match the one running in WPEngine. 
+To run a pull down in Local, pay attention to things like PHP/Database version. If the site has trouble to start, change the PHP version to match the one running in WPEngine. For example, the current website uses PHP 7.3, so need to change this
+![image](https://github.com/encgoo/wordpress/assets/6731270/d350a37d-fd06-44ce-b84b-a30ba41c2e7f)
