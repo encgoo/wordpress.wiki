@@ -45,6 +45,18 @@ Back to the Local App, click on the "..." next to your website, and select "Open
 # [Connect](https://wpengine.com/support/local/) between Local and WPEngine
 We can pull/push from/to WPEngine. 
 
+# Trouble shooting
 ## Choose PHP/Database
 To run a pull down in Local, pay attention to things like PHP/Database version. If the site has trouble to start, change the PHP version to match the one running in WPEngine. For example, the current website uses PHP 7.3, so need to change this
 ![image](https://github.com/encgoo/wordpress/assets/6731270/d350a37d-fd06-44ce-b84b-a30ba41c2e7f)
+
+## Failed to login WP Admin
+Use site shell to change the password for the user.
+```bash
+wp user list
+wp user update user_email --user_pass="NEW_PASSWORD"
+```
+Note, the wp command above might encounter critical error. See below to fix
+
+## Critical error
+Most likely it is caused by plugin. Disable all the plugin by "Go to site folder"->app->public->wp-content. Rename "plugins" into "bck-plugins", and restart the site. 
