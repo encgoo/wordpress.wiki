@@ -1,2 +1,4 @@
 # Widget
-Wordpress widget can be thought of as a collection of block. A theme defines where widgets can appear and what they contain.
+Wordpress widget can be thought of as a collection of blocks. It is a special layout element that can be added to any widget enabled area of a site. 
+
+A theme defines (different) widget enabled areas. For example, left sidebar is one possible widget area.
