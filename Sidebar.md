@@ -46,7 +46,7 @@ Open up the Advanced settings, and a name can be assigned to this Navigation blo
 
 # Add sidebar to other page
 
-# Edit existing sidbar
+# Edit existing sidebar
 
 
 # Reference
