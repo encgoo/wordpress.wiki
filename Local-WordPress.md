@@ -42,5 +42,5 @@ The Save button can be found at the top right corner.
 Back to the Local App, click on the "..." next to your website, and select "Open site". The website home page will be opened in a new browser window with the above changes.
 ![image](https://github.com/encgoo/wordpress/assets/6731270/1f7c9c45-3277-4785-b719-5142391e2d10)
 
-# [Connect](https://wpengine.com/support/local/)between Local and WPEngine
+# [Connect](https://wpengine.com/support/local/) between Local and WPEngine
 We can pull/push from/to WPEngine. 
