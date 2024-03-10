@@ -1,0 +1,1 @@
+A block called Custom HTML can be added to any page. Inside this block, HTML, JS, and CSS can be added.
