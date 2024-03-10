@@ -8,3 +8,5 @@ show full tables;
 
 From WPEngine, this is accessed via phpMyadmin:
 ![image](https://github.com/encgoo/wordpress/assets/6731270/6bf55a0e-b6f3-45cc-8f5c-cf4e3113d9a8)
+
+Select a database and then run SQL commands.
