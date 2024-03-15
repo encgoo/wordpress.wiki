@@ -14,6 +14,11 @@ This plugin can filter according to [category](https://www.wpbeginner.com/glossa
 
 After this plugin is activated, new (page) categories can be created and assigned to pages.
 
+In the following example, two categories (Cat1 and Cat2) have been created and assigned to two pages. Two tags are also created and assigned. The filter is shown as this.
+<img width="741" alt="Screenshot 2024-03-15 183201" src="https://github.com/encgoo/wordpress/assets/6731270/bb17bd47-3fbd-43e0-b480-b273609c727f">
+
+
+
 In addition, each page can be assigned tag(s). The Search & Filter plugin can filter according to tags as well.
 
 
