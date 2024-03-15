@@ -10,7 +10,12 @@ The above page shows how to install. Just need to copy to the correct folder whe
 The above plugin is used as [shortcode](https://www.wpbeginner.com/wp-tutorials/how-to-add-a-shortcode-in-wordpress/) in WordPress. 
 
 ## Capability
-This plugin can filter according to [category](https://www.wpbeginner.com/glossary/category/). By default, category only applies to posts. Need to do [this](https://www.wpbeginner.com/plugins/how-to-add-categories-and-tags-for-wordpress-pages/) to activate it for pages.
+This plugin can filter according to [category](https://www.wpbeginner.com/glossary/category/). By default, category only applies to posts. Need to do [this](https://www.wpbeginner.com/plugins/how-to-add-categories-and-tags-for-wordpress-pages/) to activate it for pages. A new [plugin](https://wordpress.org/plugins/pages-with-category-and-tag/) is needed. Install it in a similar way like above.
+
+After this plugin is activated, new (page) categories can be created and assigned to pages.
+
+In addition, each page can be assigned tag(s). The Search & Filter plugin can filter according to tags as well.
+
 
 
 # Reference
