@@ -11,13 +11,15 @@ This is [possible](https://blog.jorcus.com/a-beginners-guide-to-building-a-wordp
 Even though there are posts saying that user can remove menu bar, but the "menu" tab doesn't show up in the Page Setting page.
 On the other hand, some theme doesn't come with menu bar. Maybe it is easier to use that theme.
 
-We can customize the theme and remove the navigation bar. Select the active theme and click customize. Edit the template and remove the header completely.
+For _some_ of the theme, we can customize the theme and remove the navigation bar. 
+Select the active theme and click customize. Edit the template and remove the header completely.
 
 ## Comparison of themes
 
 |Theme | Default Menu |Default footer |
 |---|---|---|
-|Twenty TwentyFour| Light menu | |
-|Church Services|Yes| Footer of developer|
+|Twenty TwentyFour| Light menu, can delete by customizing | |
+|Church Services|Yes, can't remove| Footer of developer|
 |Church Lite| Yes| Footer?|
+|ExS Church | Yes, can't remove | Footer|
 
