@@ -22,4 +22,6 @@ Select the active theme and click customize. Edit the template and remove the he
 |Church Services|Yes, can't remove| Footer of developer|
 |Church Lite| Yes| Footer?|
 |ExS Church | Yes, can't remove | Footer|
+|Devotion | Yes, can't remove|Footer|
+|VW CHurch | Yes, can't remove from home page| Footer|
 
