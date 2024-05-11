@@ -24,4 +24,5 @@ Select the active theme and click customize. Edit the template and remove the he
 |ExS Church | Yes, can't remove | Footer|
 |Devotion | Yes, can't remove|Footer|
 |VW CHurch | Yes, can't remove from home page| Footer|
+|Twenty Seventeen|||
 
