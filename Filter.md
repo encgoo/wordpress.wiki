@@ -1,7 +1,7 @@
 Use plugin to support filter.
 
 # Plugin
-WP engine recommends [Search & Filter](https://wordpress.org/plugins/search-filter/).
+WP engine recommends [Search & Filter](https://wordpress.org/plugins/search-filter/). Its [documents](https://free.searchandfilter.com/?utm_campaign=wordpress.org&utm_source=wordpress.org&utm_medium=docslink).
 
 ## Installation
 The above page shows how to install. Just need to copy to the correct folder when running Local. Then activate it.
