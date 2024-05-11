@@ -11,5 +11,8 @@ This one insert an Event tab user its own "My Calendar" tag. It only supports Ca
 A shortcode can be inserted into any page to show the calendar.
 Its calendar has a basic filter for category.
 
+#### license
+GPL. Modification NOT allowed.
+
 
 
