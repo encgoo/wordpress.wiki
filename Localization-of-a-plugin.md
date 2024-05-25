@@ -23,7 +23,7 @@ If we don't do any translation, the above will make the Traditional Chinese use 
 Open the new po file for Traditional Chinese, and find "All Categories". There is one in line 2336. Change the following Simplified Chinese to Traditional Chinese, and save. Remove the mo file, and regenerate a new mo file. Refresh the page and see the changes. 
 
 ### Partial po file
-The po file is huge, and can we just do one string translation? My-calendar has some Traditional Chinese translation already _without_ the po file, can we just provide _additional_ translation?
+The po file is huge, and can we just do one string translation? My-calendar has some Traditional Chinese translation already _without_ the po file, we just provide _additional_ translation. For example, delete everything in the TW po file, except "All Categories", delete TW mo file, and regenerate. It works!
 
 ## Reference
 * [ref](https://colorlib.com/wp/translate-wordpress-theme-or-plugin/#:~:text=POT%20file%20is%20found%20inside%20the%20theme%20or,theme%20or%20plugin%20and%20provide%20translations%20for%20them.)
