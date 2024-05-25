@@ -26,6 +26,9 @@ Open the new po file for Traditional Chinese, and find "All Categories". There i
 ### Partial po file
 The po file is huge, and can we just do one string translation? My-calendar has some Traditional Chinese translation already _without_ the po file, we just want to provide _additional_ translation. For example, delete everything in the TW po file, except "All Categories" and the header, delete TW mo file, and regenerate. It works!
 
+### Full conversion
+An online [Chinese converter](https://www.chineseconverter.com/en/convert/simplified-to-traditional) can automatically convert simplified Chinese to traditional Chinese. More importantly, it skips/keeps all English inside. So we can input the whole po file of simplified Chinese and it will generate automatically a po file for traditional Chinese.
+
 ## Reference
 * [ref](https://colorlib.com/wp/translate-wordpress-theme-or-plugin/#:~:text=POT%20file%20is%20found%20inside%20the%20theme%20or,theme%20or%20plugin%20and%20provide%20translations%20for%20them.)
 * [WPML ref](https://wpml.org/documentation/support/translating-the-theme-you-created/)
